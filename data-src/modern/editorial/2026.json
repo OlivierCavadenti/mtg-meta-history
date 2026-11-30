@@ -774,5 +774,71 @@
       ]
     },
     "rep": 828526
+  },
+  {
+    "name": "Golgari Yawgmoth",
+    "slug": "golgari-yawgmoth",
+    "archetype": "combo",
+    "titles": [
+      "Yawgmoth"
+    ],
+    "cover": "Yawgmoth, Thran Physician",
+    "keyCards": [
+      "Yawgmoth, Thran Physician",
+      "Young Wolf",
+      "Agatha's Soul Cauldron",
+      "Delighted Halfling",
+      "Badgermole Cub",
+      "Green Sun's Zenith"
+    ],
+    "summary": {
+      "fr": "Combo de créatures Golgari : Yawgmoth, Thran Physician sacrifie des créatures undying comme Young Wolf et annule leurs marqueurs +1/+1 par des -1/-1 pour les faire revenir en boucle et piocher.",
+      "en": "Golgari creature combo: Yawgmoth, Thran Physician sacrifices undying creatures such as Young Wolf and cancels their +1/+1 counters with -1/-1 counters to loop them for cards."
+    },
+    "why": {
+      "fr": [
+        "Vainqueur d'un RCQ au SCG CON Washington en mai",
+        "Agatha's Soul Cauldron donnait la capacité de Yawgmoth aux créatures avec marqueurs",
+        "Badgermole Cub ajoutait du mana vert à chaque créature engagée pour du mana"
+      ],
+      "en": [
+        "Won an RCQ at SCG CON Washington in May",
+        "Agatha's Soul Cauldron gave Yawgmoth's ability to creatures with counters",
+        "Badgermole Cub added extra green mana whenever a creature tapped for mana"
+      ]
+    }
+  },
+  {
+    "name": "Abzan Chord",
+    "slug": "abzan-chord",
+    "archetype": "midrange",
+    "titles": [
+      "Chord Toolbox"
+    ],
+    "cover": "Chord of Calling",
+    "keyCards": [
+      "Chord of Calling",
+      "Birthing Ritual",
+      "Cauldron Familiar",
+      "Samwise Gamgee",
+      "Gilded Goose",
+      "Orcish Bowmasters"
+    ],
+    "summary": {
+      "fr": "Toolbox de créatures Abzan : Chord of Calling et Birthing Ritual vont chercher la créature adaptée dans la bibliothèque, Cauldron Familiar et les Food de Samwise Gamgee et Gilded Goose servent de fourrage.",
+      "en": "Abzan creature toolbox: Chord of Calling and Birthing Ritual fetch the right creature from the library, while Cauldron Familiar and the Food from Samwise Gamgee and Gilded Goose serve as fodder."
+    },
+    "why": {
+      "fr": [
+        "Birthing Ritual sacrifiait une créature en fin de tour pour en poser une plus chère",
+        "Cauldron Familiar revenait du cimetière contre une Food, de quoi nourrir Carrion Feeder",
+        "Des exemplaires uniques comme Haywire Mite et Sylvan Safekeeper répondaient à la demande"
+      ],
+      "en": [
+        "Birthing Ritual sacrificed a creature at end of turn to put a more expensive one onto the battlefield",
+        "Cauldron Familiar returned from the graveyard for a Food, feeding Carrion Feeder",
+        "Single copies such as Haywire Mite and Sylvan Safekeeper answered specific threats on demand"
+      ]
+    }
   }
 ]

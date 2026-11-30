@@ -1848,6 +1848,39 @@
   }
  },
  {
+  "name": "Jund Biotech",
+  "slug": "jund-biotech",
+  "archetype": "aggro",
+  "titles": [
+   "Jund Biotech Sacrifice"
+  ],
+  "cover": "Biotech Specialist",
+  "keyCards": [
+   "Biotech Specialist",
+   "The Sackville-Bagginses",
+   "Shrapnel Blast",
+   "Greedy Freebooter",
+   "Lively Dirge",
+   "Deadly Dispute"
+  ],
+  "summary": {
+   "fr": "Deck sacrifice Jund de fin 2026 : Treasure, Blood et Lander fournissent des artefacts, Biotech Specialist inflige des dégâts à chaque artefact sacrifié et Shrapnel Blast conclut la partie.",
+   "en": "Jund sacrifice deck of late 2026: Treasure, Blood and Lander tokens supply artifacts, Biotech Specialist deals damage whenever one is sacrificed and Shrapnel Blast closes the game."
+  },
+  "why": {
+   "fr": [
+    "Greedy Freebooter et Shambling Ghast laissaient un Treasure en mourant, fourrage pour Deadly Dispute",
+    "The Sackville-Bagginses piochait sur un sacrifice et drainait à chaque jeton sacrifié",
+    "Lively Dirge ramenait deux créatures du cimetière pour relancer leurs déclencheurs de mort"
+   ],
+   "en": [
+    "Greedy Freebooter and Shambling Ghast left a Treasure on death, fodder for Deadly Dispute",
+    "The Sackville-Bagginses drew a card on a sacrifice and drained for every token sacrificed",
+    "Lively Dirge returned two creatures from the graveyard to reuse their death triggers"
+   ]
+  }
+ },
+ {
   "name": "Rakdos Sacrifice",
   "slug": "rakdos-sacrifice",
   "archetype": "midrange",

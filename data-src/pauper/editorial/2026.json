@@ -236,6 +236,39 @@
     }
   },
   {
+    "name": "Flicker Tron",
+    "slug": "flicker-tron",
+    "archetype": "control",
+    "titles": [
+      "Flicker Tron"
+    ],
+    "cover": "Mnemonic Wall",
+    "keyCards": [
+      "Ghostly Flicker",
+      "Mnemonic Wall",
+      "Moment's Peace",
+      "Stonehorn Dignitary",
+      "Mystical Teachings",
+      "Expedition Map"
+    ],
+    "summary": {
+      "fr": "Contrôle Urzatron : Expedition Map assemble les terrains d'Urza, Ghostly Flicker relance Mnemonic Wall et Stonehorn Dignitary pour rejouer Moment's Peace et faire sauter les combats adverses.",
+      "en": "Urzatron control: Expedition Map assembles the Urza lands, Ghostly Flicker reuses Mnemonic Wall and Stonehorn Dignitary to recast Moment's Peace and skip the opponent's combats."
+    },
+    "why": {
+      "fr": [
+        "Mnemonic Wall récupérait Ghostly Flicker, qui la faisait revenir à son tour : une boucle de rejeu",
+        "Mystical Teachings allait chercher la pièce manquante de la boucle",
+        "Les résultats proviennent des tournois italiens de Sarzana et de Cento"
+      ],
+      "en": [
+        "Mnemonic Wall returned Ghostly Flicker, which blinked the Wall in turn: a replayable loop",
+        "Mystical Teachings found the missing piece of the loop",
+        "Results came from Italian events in Sarzana and Cento"
+      ]
+    }
+  },
+  {
     "name": "Dimir Control",
     "slug": "dimir-control",
     "archetype": "control",
@@ -471,7 +504,8 @@
     "slug": "ruby-storm",
     "archetype": "combo",
     "titles": [
-      "RG Ruby Storm"
+      "RG Ruby Storm",
+      "Rg Ruby Storm"
     ],
     "rep": 911682,
     "cover": "Seething Song",
