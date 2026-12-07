@@ -34,5 +34,7 @@ export const PIONEER_SEASONS: Season[] = [
   ] },
   { id: '2026', start: '2026-01-01', set: 'Lorwyn Eclipsed', bans: [
     { date: '2026-05-18', cards: ['Cori-Steel Cutter'] },
+    // https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026
+    { date: '2026-11-30', cards: ['Wildgrowth Walker', 'Badgermole Cub', 'Academic Dispute', 'Monstrous Rage'] },
   ] },
 ]

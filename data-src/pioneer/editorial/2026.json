@@ -2425,5 +2425,38 @@
     "Flow State and Stormchaser's Talent dug for the pieces"
    ]
   }
+ },
+ {
+  "name": "Dimir Mission",
+  "slug": "dimir-mission",
+  "archetype": "control",
+  "titles": [
+   "Dimir Mission"
+  ],
+  "cover": "Anthropological Mission",
+  "keyCards": [
+   "Anthropological Mission",
+   "Stormchaser's Talent",
+   "Flow State",
+   "Boomerang Basics",
+   "Thoughtseize",
+   "Fatal Push"
+  ],
+  "summary": {
+   "fr": "Contrôle Dimir de fin 2026 bâti sur les sorts bon marché : Anthropological Mission pioche à chaque sort non-créature, Stormchaser's Talent fournit des Otter et rejoue un sort du cimetière.",
+   "en": "Late 2026 Dimir control deck built on cheap spells: Anthropological Mission draws on every noncreature spell, Stormchaser's Talent makes Otters and returns a spell from the graveyard."
+  },
+  "why": {
+   "fr": [
+    "Consider, Sleight of Hand et Flow State alimentaient Anthropological Mission à moindre coût",
+    "Boomerang Basics renvoyait une menace adverse ou piochait en relançant un permanent allié",
+    "Thoughtseize, Fatal Push et Drown in the Loch apportaient l'interaction noire"
+   ],
+   "en": [
+    "Consider, Sleight of Hand and Flow State fed Anthropological Mission cheaply",
+    "Boomerang Basics bounced a threat, or drew a card when it returned one of your own permanents",
+    "Thoughtseize, Fatal Push and Drown in the Loch supplied the black interaction"
+   ]
+  }
  }
 ]

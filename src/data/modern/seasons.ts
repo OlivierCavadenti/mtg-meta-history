@@ -62,5 +62,7 @@ export const MODERN_SEASONS: Season[] = [
   ] },
   { id: '2026', start: '2026-01-01', set: 'Lorwyn Eclipsed', bans: [
     { date: '2026-05-01', cards: ["Phlage, Titan of Fire's Fury", 'Lotus Field'] },
+    // https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026
+    { date: '2026-11-30', cards: ['Basking Broodscale', 'Malevolent Rumble'] },
   ] },
 ]
